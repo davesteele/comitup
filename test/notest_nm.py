@@ -1,11 +1,10 @@
+import pytest
+
 # Copyright (c) 2017-2019 David Steele <dsteele@gmail.com>
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 # License-Filename: LICENSE
-
-from unittest.mock import Mock, patch
-
-import pytest
+from mock import Mock, patch
 
 from comitup import nm
 
@@ -107,7 +106,7 @@ def test_activate_connection_by_id(get_dev, monkeypatch, connections_fxt):
         "comitup.nm.nm.NetworkManager.ActivateConnection", activate
     )
 
-    nm.activate_connection_by_ssid("myssid", nm.get_wifi_device())  # type: ignore
+    nm.activate_connection_by_ssid("myssid", nm.get_wifi_device())  # noqa
     assert activate.called
 
 

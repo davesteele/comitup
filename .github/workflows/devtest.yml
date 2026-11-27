@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: ["3.10", "3.11", "3.12", "3.13", "3.14"]
+        python-version: ["3.11", "3.12", "3.13", "3.14", "3.15"]
     steps:
     - name: Check out
       uses: actions/checkout@v5
@@ -37,6 +37,7 @@ jobs:
         python -m pip install --upgrade pip
         pip install nox mypy ruff cachetools types-tabulate types-Flask
         pip install types-cachetools dbus-python pytest python-networkmanager
+        pip install mock
         pip install pygobject
     - name: Run tests
       run: |
