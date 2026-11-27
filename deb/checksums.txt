@@ -66,6 +66,7 @@ d7c61eea9dd5944c7d08a82abbc16869  comitup_1.43-1_all.deb
 6235acd501a9f4eccfdcaf923f17a8ea  comitup_1.46-1_all.deb
 d267a08fdac2d397e8f290c5debead53  comitup_1.47-1_all.deb
 c7ba9334c739d56ec3ae08cdba1a4a1c  comitup_1.47.1-1_all.deb
+960670bf1d41197b65827ddd762c8904  comitup_1.48-1_all.deb
 c505577932eb26a667fd517f8832b463  comitup_1.5-1_all.deb
 42d42beca4221d9c0dc82a1604b01d29  comitup_1.6-1_all.deb
 b2b001071cb2e52c7b4c49324e2b5f49  comitup_1.7-1_all.deb
@@ -152,6 +153,7 @@ be83a74b4a7361a2eba3e556b16bd57494707004  comitup_1.43-1_all.deb
 9c11c61a49de145940ed820b9cfb1953d72ff22f  comitup_1.46-1_all.deb
 4b4a47323a718e265de3f27ce762cce08f6ca3b8  comitup_1.47-1_all.deb
 84b3785b91bb843ee964c1dcf10545981adfce4b  comitup_1.47.1-1_all.deb
+bc822a37273cef43bd2ee0e8775e825aa168edb2  comitup_1.48-1_all.deb
 f5a7f0a09e72cf6d0699a6d26ca6c2f44c19059e  comitup_1.5-1_all.deb
 2501f130e7f1f54cc23c319581f8fd1d89e810c4  comitup_1.6-1_all.deb
 3e95c133b3331821eefd1096cd2acbe0191897e7  comitup_1.7-1_all.deb
@@ -238,6 +240,7 @@ cfe41519cb0245f1a616263f6b06ec6a04d9afa44cb871c21130047b1c8c40f6  comitup_1.43-1
 e1a72c14e34c105075aa30050011482fcce7c9215391b99a0f84a31ca171e5d3  comitup_1.46-1_all.deb
 aee71e4924936a2e1dba3f001739bccd2bb5c4da22534ad2e0133b9b51e15d0b  comitup_1.47-1_all.deb
 2a2456e00ae7cf2f12dde4a47f767fd2bd3dc57924e11cb510e8f0b3eaa4e78a  comitup_1.47.1-1_all.deb
+f0842766012229b70cdd67a10a81d64ae5b049cb93c52e5881b2c6a8a7adcf12  comitup_1.48-1_all.deb
 c8d93df4289795f1386804a457252b277d442c3d30a1da40b755ec1a55da69b8  comitup_1.5-1_all.deb
 b854e64c734cfd805ac5d7ff24f19e021f9f47723052a87141bd1433760a9b01  comitup_1.6-1_all.deb
 c488d67a42ee602f122b30293518e59cfb8644f45e83c51c461905e7588083b3  comitup_1.7-1_all.deb
@@ -261,17 +264,17 @@ ad91105dd80f482f36e301c38c85b00df5572aaf7a9f93caa65ba50b0115954c  python3-zeroco
 
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEThYJ9c3+XyA2lhtmteKT1k4ZL94FAmnlo2IACgkQteKT1k4Z
-L97hjxAA4n45e1ab/WWylM54bbLjYS/pc+YRzOu5jR73cjwqtJXAarw4qAX7VJXi
-U0BcbOB3Ym+CU2ndOl391/h9yQxaB2MBSzzlzriBGj0Lx+PHDTB2d+G9AM6CUgWC
-8EQi6ZVQh7CK1xWcXfygAzjOymuKdCy4K92n1L1FBV8BN39bTWy3o26EsnYrPSj1
-pflXh1AyxLLnWfMna493pEY5Ai0LRH1NoWHiQ+50GbrZNHc2a/VG/xAupKZ2wd5H
-+oh8rv7uaoDJygoE1h7bveYX47Y53Aibz6bkucd44vPSn8Y8yeLybYXxIJA5L9o+
-33j44+npIcKsJn2gms90SgVn4Wj9hxKWex6944ctxygrI8VecKCMlPSbrlysdPDF
-eGvKkLIT9H/qs14zBCp952uueHd9jJRX14zvPUQk9QrdxgW+F3hmFBbrGwRHQvwj
-rXdfGMQjODPssRkg9bJtlMN8iRDIHYElc3ULgjM/rf4hCF12bBZNRbhxQizwn5PD
-NxrngmzulJdQuDpijn9KOeEQQZBlfE3B/Uisx8x/aXrECIKJA4CzOTETXKBn5gb5
-gfrY8sAnfJe9ua8Q2iS5dJuEyQtUOTmDqbOuUBewmFtTyPxy1v98HcrcJxaMcz5/
-AZ7UhDrr5eqAnWvhpf7gUhba5PD5eKE9SSC1oxUi2HUdP+z9coM=
-=J7rF
+iQIzBAEBCgAdFiEEThYJ9c3+XyA2lhtmteKT1k4ZL94FAmsKBOwACgkQteKT1k4Z
+L96A0hAAk42xAWPHHClsSh9M2EuX4Z2grLAGlzzdFj82rGgozr1eHRlP84DnbjtP
+gMRD3PZRQZCGNB8fNxQm7UGf+YCVaH+GgGECfU4S82WgnfhxEMjQUSRz0gJVuZKs
+byIGLWOGkrtDyAOWJYsKvnLiXSQD6E98qveqGDqqGCnGO1Qlyq0n4eB6Wz2/Qe4V
+OGFys+xTgUunmc/9wLKOO1Y3LlDio2F/8CdtT5jjNh3LtBRKi4xgL87lNftOHC6B
+jyNXkdva3GkWVg+0UrCdiL9UuL9t3oPXvEBHM8e69A+15kBfPhslgN2VQItQqGEK
+ZImwArdxdQP6smfVRYTzylU5UdhSXJkfpOsQ7RGunissbiQi2/L+pjdDOYFzOQx1
+uQdBlJmutYAFaNipHvPu9+Qok1FFUkhoY48tOy1y19cX0Bp2XXC9hSNhIsSPIj42
+lzDlD5ZmNpxp/fZU/x7kr+Kl07XQcV7gSXaVcDp+pvQgyfqaXvjbd29jAup6YRYW
+AVxtvVG++Pg/FDr66foHk4CB+MEGUby6J1gOYrkGPyzAvENnJI9EuvPAgxNz7bHZ
+XVhcgo6tR78t0MH2LiSCDVVngAlHVQxusjd24qbET+UdTdKJtJPbb7f3AhMfBhg8
+l6cpGZx773/oMn7MAzCE7OHPn49akpjySBbQNv1q50FXOgU+dC4=
+=ANs5
 -----END PGP SIGNATURE-----
