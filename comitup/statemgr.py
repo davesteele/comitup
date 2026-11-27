@@ -116,7 +116,7 @@ class Comitup(dbus.service.Object):
     def get_info(self) -> Dict[str, str]:
         if not conf or not data:
             sys.exit(1)
-        return get_info(conf, data)
+        return iget_info(conf, data)
 
     @dbus.service.method(comitup_int, in_signature="", out_signature="")
     def nuke(self) -> None:
@@ -126,7 +126,7 @@ class Comitup(dbus.service.Object):
         timeout_add(10, do_nuke)
 
 
-def get_info(conf: "Config", data: "persist") -> Dict[str, str]:
+def iget_info(conf: "Config", data: "persist") -> Dict[str, str]:
     if not conf or not data:
         sys.exit(1)
 
