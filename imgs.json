@@ -1,38 +1,38 @@
 {
     "full64": {
         "bits": 64,
-        "compressed": 2128276994,
-        "compressedstr": "2.1 G",
-        "filename": "image_2026-08-17-Comitup64.zip",
-        "infoname": "2026-08-17-Comitup64.info",
+        "compressed": 1852747668,
+        "compressedstr": "1.8 G",
+        "filename": "image_2026-11-27-Comitup64.zip",
+        "infoname": "2026-11-27-Comitup64.info",
         "latestname": "comitup64",
-        "magnet": "magnet:?xt=urn:btih:ff6addc780afae9e1f2572caa7c505cb4b4639fd&dn=image_2026-08-17-Comitup64.zip&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce\n",
+        "magnet": "magnet:?xt=urn:btih:b4c0f8e59c839573c1ba8383fcf00faa6cd4f711&dn=image_2026-11-27-Comitup64.zip&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce\n",
         "name": "",
-        "uncompressed": 6962544640,
-        "uncompressedstr": "6.8 G"
+        "uncompressed": 6081740800,
+        "uncompressedstr": "5.9 G"
     },
     "lite32": {
         "bits": 32,
-        "compressed": 928716059,
-        "compressedstr": "907 M",
-        "filename": "image_2026-08-17-Comitup32-lite.zip",
-        "infoname": "2026-08-17-Comitup32-lite.info",
+        "compressed": 940986096,
+        "compressedstr": "919 M",
+        "filename": "image_2026-11-27-Comitup32-lite.zip",
+        "infoname": "2026-11-27-Comitup32-lite.info",
         "latestname": "comitup32-lite",
-        "magnet": "magnet:?xt=urn:btih:5994dd0e79224b4758309341c68fb2d15fdea46b&dn=image_2026-08-17-Comitup32-lite.zip&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce\n",
+        "magnet": "magnet:?xt=urn:btih:319fb2b2f4038ad57e6c8940d655d487853b1223&dn=image_2026-11-27-Comitup32-lite.zip&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce\n",
         "name": "Lite ",
-        "uncompressed": 3061841920,
+        "uncompressed": 3095396352,
         "uncompressedstr": "3.0 G"
     },
     "lite64": {
         "bits": 64,
-        "compressed": 939285166,
-        "compressedstr": "917 M",
-        "filename": "image_2026-08-17-Comitup64-lite.zip",
-        "infoname": "2026-08-17-Comitup64-lite.info",
+        "compressed": 949075640,
+        "compressedstr": "927 M",
+        "filename": "image_2026-11-27-Comitup64-lite.zip",
+        "infoname": "2026-11-27-Comitup64-lite.info",
         "latestname": "comitup64-lite",
-        "magnet": "magnet:?xt=urn:btih:78c40070ed1dd9088ae5325f944350ef7d7300b9&dn=image_2026-08-17-Comitup64-lite.zip&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce\n",
+        "magnet": "magnet:?xt=urn:btih:a5b87b083a781e402da0915f022b9e39ccf7e83f&dn=image_2026-11-27-Comitup64-lite.zip&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce\n",
         "name": "Lite ",
-        "uncompressed": 3330277376,
+        "uncompressed": 3388997632,
         "uncompressedstr": "3.3 G"
     }
 }
