@@ -1,3 +1,9 @@
+comitup (1.48.1-1) unstable; urgency=medium
+
+  * Fix CI by using unittest mock.
+
+ -- David Steele <steele@debian.org>  Sun, 29 Nov 2026 21:03:54 -0500
+
 comitup (1.48-1) unstable; urgency=medium
 
   * Fix dependency on avahi-daemon for startup.
