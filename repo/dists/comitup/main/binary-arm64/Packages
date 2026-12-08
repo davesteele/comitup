@@ -1,5 +1,5 @@
 Package: comitup
-Version: 1.48-1
+Version: 1.48.1-1
 Architecture: all
 Maintainer: David Steele <steele@debian.org>
 Installed-Size: 1914
@@ -8,11 +8,11 @@ Suggests: python3-tabulate
 Homepage: https://davesteele.github.io/comitup/
 Priority: optional
 Section: net
-Filename: pool/main/c/comitup/comitup_1.48-1_all.deb
+Filename: pool/main/c/comitup/comitup_1.48.1-1_all.deb
 Size: 176388
-SHA256: f0842766012229b70cdd67a10a81d64ae5b049cb93c52e5881b2c6a8a7adcf12
-SHA1: bc822a37273cef43bd2ee0e8775e825aa168edb2
-MD5sum: 960670bf1d41197b65827ddd762c8904
+SHA256: 43018ca5a501a4183efec267aedb7e4ff7a77335a6858457c64068bbc0b394d5
+SHA1: c48f59465890295a10f8f59015f0b46ba8c3a57b
+MD5sum: 0fefc425cf57ae8399931ec7d2e9202f
 Description: bootstrap Wi-Fi using Wi-Fi
  Comitup will attempt to connect to Wi-Fi using an established connection. If
  that fails, it creates a hotspot and web service to aid in configuring a
